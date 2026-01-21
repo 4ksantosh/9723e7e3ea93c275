@@ -1,0 +1,168 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.02,0:00:06.07,Default,,0,0,0,,We barely stopped Shockwave,
+Dialogue: 0,0:00:06.10,0:00:08.10,Default,,0,0,0,,from destroying this planet.
+Dialogue: 0,0:00:08.15,0:00:12.15,Default,,0,0,0,,But the Decepticon armada
+Dialogue: 0,0:00:12.19,0:00:14.94,Default,,0,0,0,,We need the rest of the
+Dialogue: 0,0:00:16.61,0:00:19.15,Default,,0,0,0,,We need Optimus.
+Dialogue: 0,0:00:19.20,0:00:21.08,Default,,0,0,0,,We need to find the Ark.
+Dialogue: 0,0:00:21.12,0:00:23.21,Default,,0,0,0,,You said you might have a way.
+Dialogue: 0,0:00:23.25,0:00:25.38,Default,,0,0,0,,Ah, yes, about that.
+Dialogue: 0,0:00:25.41,0:00:27.96,Default,,0,0,0,,There's something I want
+Dialogue: 0,0:00:30.96,0:00:33.21,Default,,0,0,0,,[menacing music]
+Dialogue: 0,0:00:43.98,0:00:46.36,Default,,0,0,0,,This is the world,
+Dialogue: 0,0:00:46.39,0:00:49.06,Default,,0,0,0,,the day the Ark crashed.
+Dialogue: 0,0:00:51.32,0:00:54.16,Default,,0,0,0,,♪
+Dialogue: 0,0:01:09.00,0:01:11.25,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
+Dialogue: 0,0:01:12.09,0:01:15.59,Default,,0,0,0,,A map of Pangaea!
+Dialogue: 0,0:01:15.63,0:01:18.59,Default,,0,0,0,,Roaming the coastlines,
+Dialogue: 0,0:01:18.63,0:01:22.51,Default,,0,0,0,,I can't believe it was only
+Dialogue: 0,0:01:22.56,0:01:25.56,Default,,0,0,0,,And look! This is where
+Dialogue: 0,0:01:25.60,0:01:28.94,Default,,0,0,0,,Grimlock,
+Dialogue: 0,0:01:28.98,0:01:30.57,Default,,0,0,0,,Mondo rad!
+Dialogue: 0,0:01:30.61,0:01:33.91,Default,,0,0,0,,But the question is...
+Dialogue: 0,0:01:33.94,0:01:37.90,Default,,0,0,0,,This map chronicles my
+Dialogue: 0,0:01:37.95,0:01:41.91,Default,,0,0,0,,Sadly, my search ended when
+Dialogue: 0,0:01:41.95,0:01:45.45,Default,,0,0,0,,All I managed to locate were
+Dialogue: 0,0:01:48.21,0:01:51.55,Default,,0,0,0,,But I was so close, I could
+Dialogue: 0,0:01:51.58,0:01:54.25,Default,,0,0,0,,The Ark crashed here in
+Dialogue: 0,0:01:56.34,0:01:59.26,Default,,0,0,0,,Fantastic data!
+Dialogue: 0,0:01:59.30,0:02:02.10,Default,,0,0,0,,But your conclusion
+Dialogue: 0,0:02:02.14,0:02:03.93,Default,,0,0,0,,Do tell.
+Dialogue: 0,0:02:03.97,0:02:07.18,Default,,0,0,0,,By compiling the locations of
+Dialogue: 0,0:02:07.22,0:02:09.22,Default,,0,0,0,,along with the Ark's
+Dialogue: 0,0:02:09.27,0:02:11.15,Default,,0,0,0,,from Teletraan-1's database,
+Dialogue: 0,0:02:11.19,0:02:14.69,Default,,0,0,0,,I conclude the Ark crashed...
+Dialogue: 0,0:02:14.73,0:02:17.07,Default,,0,0,0,,Ha! Schweeeeeet!
+Dialogue: 0,0:02:17.11,0:02:19.57,Default,,0,0,0,,Of course that's where it
+Dialogue: 0,0:02:19.61,0:02:22.32,Default,,0,0,0,,Taking into account climate
+Dialogue: 0,0:02:22.36,0:02:24.32,Default,,0,0,0,,and a multitude of
+Dialogue: 0,0:02:24.37,0:02:26.54,Default,,0,0,0,,The Ark is now buried in
+Dialogue: 0,0:02:26.58,0:02:29.42,Default,,0,0,0,,of the United States!
+Dialogue: 0,0:02:29.46,0:02:32.51,Default,,0,0,0,,[laughs] Little drone,
+Dialogue: 0,0:02:32.54,0:02:34.25,Default,,0,0,0,,Wicked!
+Dialogue: 0,0:02:34.29,0:02:36.13,Default,,0,0,0,,Woo! [laughter]
+Dialogue: 0,0:02:38.13,0:02:40.30,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:02:41.63,0:02:44.34,Default,,0,0,0,,My plan has worked.
+Dialogue: 0,0:02:45.01,0:02:46.43,Default,,0,0,0,,Fools.
+Dialogue: 0,0:02:46.47,0:02:50.02,Default,,0,0,0,,Seekers. You will intercept
+Dialogue: 0,0:02:50.06,0:02:52.48,Default,,0,0,0,,Destroy them.
+Dialogue: 0,0:02:52.52,0:02:54.48,Default,,0,0,0,,Seekers, move out!
+Dialogue: 0,0:02:59.78,0:03:02.37,Default,,0,0,0,,♪
+Dialogue: 0,0:03:10.66,0:03:12.37,Default,,0,0,0,,Attention crew members,
+Dialogue: 0,0:03:12.41,0:03:14.71,Default,,0,0,0,,we are now approaching
+Dialogue: 0,0:03:14.75,0:03:17.13,Default,,0,0,0,,This is where the Ark is buried!
+Dialogue: 0,0:03:17.17,0:03:19.59,Default,,0,0,0,,Mount Saint Hilary
+Dialogue: 0,0:03:19.63,0:03:22.30,Default,,0,0,0,,that make up what is called
+Dialogue: 0,0:03:22.34,0:03:24.55,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:03:24.59,0:03:26.47,Default,,0,0,0,,Seekers incoming!
+Dialogue: 0,0:03:30.52,0:03:32.40,Default,,0,0,0,,Taking evasive maneuvers!
+Dialogue: 0,0:03:36.69,0:03:39.11,Default,,0,0,0,,♪♪
+Dialogue: 0,0:03:44.32,0:03:46.53,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:03:53.12,0:03:55.75,Default,,0,0,0,,[battle noise]
+Dialogue: 0,0:04:12.73,0:04:14.69,Default,,0,0,0,,Let go!
+Dialogue: 0,0:04:17.86,0:04:20.24,Default,,0,0,0,,[battle noise]
+Dialogue: 0,0:04:23.15,0:04:25.28,Default,,0,0,0,,[alarm sounds]
+Dialogue: 0,0:04:30.45,0:04:32.54,Default,,0,0,0,,Huaaa!
+Dialogue: 0,0:04:35.79,0:04:38.21,Default,,0,0,0,,Aghhhh! Uh!
+Dialogue: 0,0:04:42.55,0:04:44.84,Default,,0,0,0,,♪
+Dialogue: 0,0:04:45.80,0:04:47.80,Default,,0,0,0,,[roar]
+Dialogue: 0,0:04:54.81,0:04:58.81,Default,,0,0,0,,Grimlock save Bumblebee!
+Dialogue: 0,0:05:00.27,0:05:02.23,Default,,0,0,0,,Wasn't that an exciting flight!
+Dialogue: 0,0:05:02.28,0:05:05.16,Default,,0,0,0,,Oh look,
+Dialogue: 0,0:05:08.45,0:05:10.66,Default,,0,0,0,,[battle noise]
+Dialogue: 0,0:05:11.83,0:05:13.71,Default,,0,0,0,,[footsteps crashing]
+Dialogue: 0,0:05:18.33,0:05:20.33,Default,,0,0,0,,[baby crying]
+Dialogue: 0,0:05:23.30,0:05:26.51,Default,,0,0,0,,Grimlock no like plane!
+Dialogue: 0,0:05:27.51,0:05:29.55,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:05:29.59,0:05:32.72,Default,,0,0,0,,Look ma, I can fly!
+Dialogue: 0,0:05:35.31,0:05:38.60,Default,,0,0,0,,[exciting music]
+Dialogue: 0,0:05:41.90,0:05:44.65,Default,,0,0,0,,[loud clanging, explosions]
+Dialogue: 0,0:05:49.32,0:05:51.16,Default,,0,0,0,,Crew member Grimlock...
+Dialogue: 0,0:05:51.20,0:05:52.66,Default,,0,0,0,,Can I be of assistance?
+Dialogue: 0,0:05:52.70,0:05:54.54,Default,,0,0,0,,Yes!
+Dialogue: 0,0:05:54.58,0:05:57.29,Default,,0,0,0,,Wheeeeee!
+Dialogue: 0,0:05:57.33,0:06:00.67,Default,,0,0,0,,I am your doom and
+Dialogue: 0,0:06:00.71,0:06:03.55,Default,,0,0,0,,what? what's going on?
+Dialogue: 0,0:06:03.59,0:06:05.63,Default,,0,0,0,,get it off!
+Dialogue: 0,0:06:08.42,0:06:10.72,Default,,0,0,0,,[yells]
+Dialogue: 0,0:06:11.80,0:06:13.59,Default,,0,0,0,,[groans]
+Dialogue: 0,0:06:16.43,0:06:18.47,Default,,0,0,0,,Hi!
+Dialogue: 0,0:06:22.90,0:06:24.90,Default,,0,0,0,,[machine-gun fire]
+Dialogue: 0,0:06:25.98,0:06:28.32,Default,,0,0,0,,Whooaa!
+Dialogue: 0,0:06:28.36,0:06:30.20,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:06:30.24,0:06:32.24,Default,,0,0,0,,[groans]
+Dialogue: 0,0:06:32.28,0:06:35.53,Default,,0,0,0,,{\i1}Slipstream!{\i0}
+Dialogue: 0,0:06:35.58,0:06:38.29,Default,,0,0,0,,{\i1}Are you laying down{\i0}
+Dialogue: 0,0:06:38.33,0:06:41.75,Default,,0,0,0,,Starscream? No, sir.
+Dialogue: 0,0:06:41.79,0:06:43.46,Default,,0,0,0,,{\i1}I should hope so.{\i0}
+Dialogue: 0,0:06:43.50,0:06:46.96,Default,,0,0,0,,{\i1}The Decepticon armada has{\i0}
+Dialogue: 0,0:06:47.00,0:06:50.21,Default,,0,0,0,,{\i1}Prepare the arrival{\i0}
+Dialogue: 0,0:06:50.26,0:06:52.93,Default,,0,0,0,,We - we're on our way to
+Dialogue: 0,0:06:52.97,0:06:56.22,Default,,0,0,0,,with...uh, Shockwave.
+Dialogue: 0,0:06:56.26,0:06:59.72,Default,,0,0,0,,{\i1}Shockwave is there with you?{\i0}
+Dialogue: 0,0:06:59.77,0:07:03.90,Default,,0,0,0,,{\i1}And why does he always do this{\i0}
+Dialogue: 0,0:07:05.44,0:07:07.74,Default,,0,0,0,,...but unfortunately,
+Dialogue: 0,0:07:07.78,0:07:10.41,Default,,0,0,0,,have destroyed
+Dialogue: 0,0:07:10.44,0:07:12.69,Default,,0,0,0,,Hey everybody, we've got to get
+Dialogue: 0,0:07:12.74,0:07:15.62,Default,,0,0,0,,Now! Let's go-go-go!
+Dialogue: 0,0:07:15.66,0:07:20.25,Default,,0,0,0,,Hey now, slow down!
+Dialogue: 0,0:07:20.29,0:07:23.92,Default,,0,0,0,,{\i1}The Decepticon armada{\i0}
+Dialogue: 0,0:07:23.96,0:07:27.00,Default,,0,0,0,,{\i1}Prepare the arrival site{\i0}
+Dialogue: 0,0:07:27.04,0:07:29.46,Default,,0,0,0,,Let's move!
+Dialogue: 0,0:07:35.47,0:07:38.43,Default,,0,0,0,,♪♪
+Dialogue: 0,0:07:43.89,0:07:47.56,Default,,0,0,0,,The quickest way to the Ark
+Dialogue: 0,0:07:59.58,0:08:01.92,Default,,0,0,0,,[loud boom]
+Dialogue: 0,0:08:04.08,0:08:07.67,Default,,0,0,0,,Is there any chance the Ark
+Dialogue: 0,0:08:07.71,0:08:10.34,Default,,0,0,0,,There is a chance.
+Dialogue: 0,0:08:10.38,0:08:13.51,Default,,0,0,0,,No matter how small,
+Dialogue: 0,0:08:13.55,0:08:15.68,Default,,0,0,0,,[cracking]
+Dialogue: 0,0:08:17.43,0:08:18.97,Default,,0,0,0,,Aghhhhh!
+Dialogue: 0,0:08:19.01,0:08:20.85,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:08:23.77,0:08:26.56,Default,,0,0,0,,Great shortcut!
+Dialogue: 0,0:08:28.90,0:08:32.45,Default,,0,0,0,,The Ark is just on the other
+Dialogue: 0,0:08:32.49,0:08:34.91,Default,,0,0,0,,Be careful!
+Dialogue: 0,0:08:35.82,0:08:37.78,Default,,0,0,0,,I got this!
+Dialogue: 0,0:08:39.87,0:08:41.75,Default,,0,0,0,,[crumbling]
+Dialogue: 0,0:08:43.66,0:08:45.75,Default,,0,0,0,,How resourceful,
+Dialogue: 0,0:08:45.79,0:08:47.75,Default,,0,0,0,,Meet you on
+Dialogue: 0,0:08:52.55,0:08:55.55,Default,,0,0,0,,Follow me, no time to waste!
+Dialogue: 0,0:08:57.89,0:08:59.77,Default,,0,0,0,,This reminds me of
+Dialogue: 0,0:08:59.80,0:09:01.72,Default,,0,0,0,,I explored the lithium caves
+Dialogue: 0,0:09:01.76,0:09:04.68,Default,,0,0,0,,beneath Cybertron's acid wastes.
+Dialogue: 0,0:09:04.73,0:09:06.65,Default,,0,0,0,,Huh!
+Dialogue: 0,0:09:06.69,0:09:09.11,Default,,0,0,0,,I was crossing
+Dialogue: 0,0:09:09.15,0:09:12.11,Default,,0,0,0,,and just as I made it to
+Dialogue: 0,0:09:12.15,0:09:15.40,Default,,0,0,0,,[cracking]
+Dialogue: 0,0:09:15.44,0:09:17.90,Default,,0,0,0,,Grimlock!
+Dialogue: 0,0:09:17.95,0:09:20.91,Default,,0,0,0,,No! That magma is over
+Dialogue: 0,0:09:20.95,0:09:23.12,Default,,0,0,0,,You will melt!
+Dialogue: 0,0:09:23.16,0:09:26.04,Default,,0,0,0,,[Rocky voice]
+Dialogue: 0,0:09:23.16,0:09:26.04,Default,,0,0,0,,something we can do!
+Dialogue: 0,0:09:30.17,0:09:32.76,Default,,0,0,0,,[roar]
+Dialogue: 0,0:09:38.18,0:09:40.64,Default,,0,0,0,,Sweet Solus Prime!
+Dialogue: 0,0:09:40.68,0:09:42.77,Default,,0,0,0,,Grimlock hot!
+Dialogue: 0,0:09:44.72,0:09:46.39,Default,,0,0,0,,Apologies, my friends.
+Dialogue: 0,0:09:46.43,0:09:48.39,Default,,0,0,0,,I occasionally get
+Dialogue: 0,0:09:48.44,0:09:50.61,Default,,0,0,0,,when telling tales
+Dialogue: 0,0:09:51.77,0:09:54.69,Default,,0,0,0,,Glad you're okay... Ow!
+Dialogue: 0,0:09:54.73,0:09:58.61,Default,,0,0,0,,We must hurry! Scans indicate
+Dialogue: 0,0:10:02.12,0:10:03.75,Default,,0,0,0,,Shall we?
+Dialogue: 0,0:10:03.78,0:10:06.16,Default,,0,0,0,,[laughs] We shall.
+Dialogue: 0,0:10:09.87,0:10:11.79,Default,,0,0,0,,The Ark...
+Dialogue: 0,0:10:15.13,0:10:17.42,Default,,0,0,0,,We've finally found it!
+Dialogue: 0,0:10:17.47,0:10:19.18,Default,,0,0,0,,Home sweet home!
+Dialogue: 0,0:10:22.72,0:10:24.64,Default,,0,0,0,,Thank you, not crew!
+Dialogue: 0,0:10:26.56,0:10:29.02,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:10:34.23,0:10:36.57,Default,,0,0,0,,♪♪
